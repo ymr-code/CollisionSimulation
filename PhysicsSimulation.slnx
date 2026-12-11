@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PhysicsSimulation.vcxproj" Id="f3df60de-3010-4a19-8a7a-c7ec83e53106" />
+</Solution>
